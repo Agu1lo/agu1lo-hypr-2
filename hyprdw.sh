@@ -1,6 +1,6 @@
 echo "sure thing boss" 
 
-sudo pacman -Sy fastfetch nautilus fuzzel hyprland kitty waybar hyprpaper vim swaybg sddmfish wayland
+sudo pacman -Sy fastfetch nautilus fuzzel hyprland kitty waybar hyprpaper vim swaybg sddmfish wayland base-devel
 
 
 mkdir ~/.rice 
@@ -15,7 +15,10 @@ cp -r  wallpapers ~/.rice
 
 
 
+
 chsh -s "$(command -v fish)"
+
+sudo git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
 
 sudo systemctl enable --now sddm 
 
