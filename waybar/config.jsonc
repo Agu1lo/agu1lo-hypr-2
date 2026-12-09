@@ -5,7 +5,10 @@
         "custom/sep",
         "mpris"
     ],
-    "modules-center": [],
+    "modules-center": [
+        "clock"
+    ],
+
 
     "modules-right": [
         "custom/cpucat",
@@ -18,7 +21,7 @@
         "custom/sep",
         "disk",
         "custom/sep",
-        "clock",
+        "battery",
         "custom/sep",
         "tray"
     ],
