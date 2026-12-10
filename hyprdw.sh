@@ -6,8 +6,7 @@ git clone https://github.com/CachyOS/cachyos-fish-config
 
 
 mkdir ~/.rice 
-
-rm cachy-fish-config/config.fish
+h
 
 cp -r fastfetch ~/.config
 cp -r fuzzel ~/.config
