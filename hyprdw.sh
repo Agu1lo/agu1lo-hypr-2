@@ -1,6 +1,6 @@
 echo "sure thing boss" 
 
-sudo pacman -Sy fastfetch nautilus fuzzel hyprland kitty waybar hyprpaper vim swaybg sddmfish wayland base-devel
+sudo pacman -Sy fastfetch nautilus fuzzel hyprland kitty waybar hyprpaper vim sddmfish wayland base-devel sudo playerctl pamixer brightnessctl
 
 
 mkdir ~/.rice 
@@ -23,7 +23,7 @@ sudo git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
 sudo systemctl enable --now sddm 
 
 
-
+fastfetch
 
 
 echo "all done :)"
