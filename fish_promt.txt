@@ -1,0 +1,11 @@
+function fish_prompt
+    set -l last $status
+    if test $last -ne 0
+        set_color red
+    else
+        set_color green
+    end
+    echo -n '> '
+    set_color normal
+end
+funcsave fish_prompt

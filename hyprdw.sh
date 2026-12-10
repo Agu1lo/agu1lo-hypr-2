@@ -6,7 +6,7 @@ git clone https://github.com/CachyOS/cachyos-fish-config
 
 
 mkdir ~/.rice 
-h
+
 
 cp -r fastfetch ~/.config
 cp -r fuzzel ~/.config
@@ -27,6 +27,7 @@ sudo git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
 
 sudo systemctl enable --now sddm 
 
+echo fish_promt.txt
 
 fastfetch
 
