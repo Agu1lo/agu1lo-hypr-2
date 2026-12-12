@@ -1,4 +1,4 @@
-j----------------------------
+----------------------------
 --      Agu1lo Config     --
 ----------------------------
 
@@ -24,7 +24,7 @@ local menu = "hyprlauncher"
 -------------------
 ---- AUTOSTART ----
 -------------------
--
+
 hl.on("hyprland.start", function()
 	hl.exec_cmd(terminal)
 	hl.exec_cmd("waybar")
