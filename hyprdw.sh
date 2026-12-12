@@ -1,6 +1,6 @@
 echo "sure thing boss" 
 
-sudo pacman -Sy fastfetch nautilus fuzzel hyprland kitty waybar hyprpaper vim sddmfish wayland base-devel sudo playerctl pamixer brightnessctl
+sudo pacman -Sy fastfetch nautilus fuzzel hyprland kitty waybar hyprpaper vim sddm fish wayland base-devel sudo playerctl pamixer brightnessctl
 
 git clone https://github.com/CachyOS/cachyos-fish-config
 

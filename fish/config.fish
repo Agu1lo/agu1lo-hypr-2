@@ -1,4 +1,4 @@
-source ~/.config/fish/cachyos-fish-config/cachyos-config.fish
+source ~/.config/fish/cachyos-config.fish
 
 # overwrite greeting
 # potentially disabling fastfetch
